@@ -1,5 +1,17 @@
 # RedPill Verifier
 
+> **Deprecated — legacy verifier.** This verifier is no longer maintained. The repository is scheduled for archival.
+>
+> For current ACI-compatible RedPill integrations, use
+> [`@phala/aci-verifier`](https://github.com/Dstack-TEE/private-ai-gateway/tree/main/clients/verifier-ts).
+> Follow its documentation for supported APIs, verification coverage, and limitations, and the
+> [E2EE v2.1 migration guide](https://github.com/Dstack-TEE/private-ai-gateway/blob/main/docs/e2ee-v2.1-migration.md)
+> for encrypted transport.
+>
+> The code, examples, and verification claims below describe the legacy implementation and are retained for historical reference.
+
+## Legacy documentation
+
 Verify that AI responses come from genuine TEE hardware. One npm package, two verification depths, four providers.
 
 ```typescript
